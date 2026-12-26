@@ -1,0 +1,56 @@
+{
+  "name": "atlas-chat",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "migrate": "node --import tsx scripts/migrate.ts",
+    "worker": "node --import tsx scripts/worker.ts",
+    "benchmark": "node --import tsx scripts/benchmark.ts",
+    "test": "node --import tsx --test scripts/core.test.ts",
+    "smoke": "node --import tsx scripts/smoke.ts",
+    "import-library": "node --import tsx scripts/import-library.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1195.0",
+    "@aws-sdk/s3-request-presigner": "^3.1195.0",
+    "@electric-sql/pglite": "0.6.3",
+    "@electric-sql/pglite-pgvector": "0.1.3",
+    "@next/env": "^16.5.3",
+    "better-auth": "^1.7.31",
+    "js-tiktoken": "^1.0.21",
+    "katex": "^0.19.1",
+    "lucide-react": "^1.95.0",
+    "mammoth": "^1.13.1",
+    "next": "^16.5.3",
+    "openai": "^7.80.0",
+    "pdfjs-dist": "^6.5.438",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "rehype-highlight": "^7.0.2",
+    "rehype-katex": "^7.0.1",
+    "remark-gfm": "^4.0.1",
+    "remark-math": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "playwright": "^1.66.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "overrides": {
+    "katex": "$katex"
+  }
+}

@@ -1,0 +1,7 @@
+/node_modules/
+/.next/
+/.atlas/
+/.env*
+!/.env.example
+*.tsbuildinfo
+next-env.d.ts
